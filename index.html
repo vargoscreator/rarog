@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Rarog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="body"> 
+    <header class="header header-transparent">
+        <div class="container">
+            <div class="header__inner">
+                <a class="header__logo" href="index.html">
+                    <img src="img/logo.svg" alt="">
+                </a>
+                <nav class="header__menu">
+                    <ul>
+                        <li class="menu-item menu-item-children">
+                            <a href="#">КАТАЛОГ <span></span></a>
+                            <div class="header__menu-content">
+                                <ul class="header__menu-sub">
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">FPV-ДРОНИ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/1.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">FPV-ДРОНИ НА ОПТОВОЛОКНІ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/2.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">ЛІТАК-КАМІКАДЗЕ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/3.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">РЕТРАНСЛЯТОРИ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/4.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">КОМПЛЕКСИ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/5.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <h3 class="header__menu-title">ОБЛАДНАННЯ</h3>
+                                            <div class="header__menu-image">
+                                                <img src="img/header/6.png" alt="">
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">ПРО НАС</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">КОНТАКТИ</a>
+                        </li>
+                    </ul>
+                    <a class="header__btn btn btn-icon" href="#">ЗВ’ЯЗАТИСЬ З НАМИ</a>
+                </nav>
+                <div class="header__content">
+                    <div class="header__lang">
+                        <a class="header__lang-item active" href="#">UA</a>
+                        <a class="header__lang-item" href="#">EN</a>
+                    </div>
+                    <a class="header__btn btn-3" href="#">ЗВ’ЯЗАТИСЬ З НАМИ</a>
+                    <button class="header__burger"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero__bg"></div>
+            <div class="hero__bg"></div>
+            <div class="noise">
+                <div>
+                    <svg width="0" height="0">
+                    <filter id="noise">
+                        <feTurbulence type="fractalNoise" baseFrequency=".4" numOctaves="3" result="noise" />
+                        <feBlend in="SourceGraphic" in2="noise" mode="multiply" />
+                    </filter>
+                    </svg>
+                </div>
+            </div>
+            <div class="container">
+                <div class="hero__inner">
+                    <div class="hero__info">
+                        <h1 class="hero__info-title">RAROG AEROSPACE</h1>
+                        <p class="hero__info-name">Integrated UAV systems. Mission-ready</p>
+                        <div class="hero__info-buttons">
+                            <a class="hero__info-btn btn btn-icon" href="#">Переглянути каталог</a>
+                            <a class="hero__info-btn btn-2 btn-icon" href="#">Замовити</a>
+                        </div>
+                    </div>
+                </div>
+                    <div class="hero__content">
+                        <div class="hero__slider">
+                            <div class="swiper-wrapper">
+                                <div class="hero__slide swiper-slide">
+                                    <img src="img/hero/photo.png" alt="">
+                                </div>
+                                <div class="hero__slide swiper-slide">
+                                    <img src="img/hero/photo.png" alt="">
+                                </div>
+                                <div class="hero__slide swiper-slide">
+                                    <img src="img/hero/photo.png" alt="">
+                                </div>
+                                <div class="hero__slide swiper-slide">
+                                    <img src="img/hero/photo.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero__slider-pagination"></div>
+                    </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="container">
+                <div class="categories__inner">
+                    <h2 class="categories__title">Категорії</h2>
+                    <div class="categories__block">
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">fpv-дрони</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/1.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">fpv-дрони <br>на оптоволокні</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/2.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">Літак-камікадзе</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/3.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">Ретранслятори</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/4.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">Обладнання</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/5.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                        <a class="categories__item" href="#">
+                            <h3 class="categories__item-title">Комплекси</h3>
+                            <div class="categories__item-image">
+                                <img src="img/categories/6.png" alt="">
+                            </div>
+                            <span class="categories__item-btn btn btn-icon"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="complex">
+            <div class="container">
+                <div class="complex__inner">
+                    <h2 class="complex__title">
+                        <span class="title-small">КОМПЛЕКС</span>
+                        <span>БпАК <mark>«РАРОГ-7»</mark></span>
+                    </h2>
+                    <div class="complex__content">
+                        <div class="complex__info">
+                            <div class="complex__info-item active">
+                                <span class="complex__info-num">[ 01 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 02 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 03 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 04 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 05 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 06 ]</span>
+                            </div>
+                            <div class="complex__info-item">
+                                <span class="complex__info-num">[ 07 ]</span>
+                            </div>
+                            <div class="complex__info-bg">
+                                <img src="img/complex/bg.png" alt="">
+                            </div>
+                        </div>
+                        <div class="complex__block">
+                            <div class="complex__item active">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">РАРОГ-7</h3>
+                                    <p class="complex__item-num">[ 01 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">РАРОГ-7Т</h3>
+                                    <p class="complex__item-num">[ 02 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">РАРОГ-7- МАД</h3>
+                                    <p class="complex__item-num">[ 03 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">РАРОГ-7Т- МАД</h3>
+                                    <p class="complex__item-num">[ 04 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">RAS Ground Station</h3>
+                                    <p class="complex__item-num">[ 05 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">RAS-R</h3>
+                                    <p class="complex__item-num">[ 06 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="complex__item">
+                                <div class="complex__item-top">
+                                    <h3 class="complex__item-title">CONTAINER</h3>
+                                    <p class="complex__item-num">[ 07 ]</p>
+                                </div>
+                                <div class="complex__item-content">
+                                    <p class="complex__item-descr">FPV-квадрокоптер 7 дюймів «РАРОГ-7» (сутінкова камера) з акумуляторною батареєю 6S2P 10000 mAh – <strong>50 шт.</strong></p>
+                                    <div class="complex__item-bottom">
+                                        <div class="complex__item-image">
+                                            <img src="img/complex/1.png" alt="">
+                                        </div>
+                                        <a class="complex__item-btn btn btn-icon" href="#">Переглянути</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <div class="about__inner">
+                    <div class="about__image">
+                        <img src="img/about.png" alt="">
+                    </div>
+                    <div class="about__content">
+                        <h2 class="about__title">пРО НАС</h2>
+                        <ul class="about__list">
+                            <li>ТОВ "РАРОГ АЕРОСПЕЙС" - розробники безпілотних авіаційних комплексів "РАРОГ" та один з провідних виробників FPV-безпілотників в Україні.</li>
+                            <li>БпЛА РАРОГ широко використовуються на полі бою в Україні з 2023 року, кодифіковані та прийняті на озброєння Збройними силами України.</li>
+                        </ul>
+                        <p class="about__code">Код виробника NCAGE A41NJ</p>
+                        <div class="about__info">
+                            <h4 class="about__info-descr"><span>100к+</span> одиниць виготовлено</h4>
+                            <h4 class="about__info-descr"><span>60км</span> важливі дані -2</h4>
+                            <h4 class="about__info-descr"><span>12+</span> важливі дані -3</h4>
+                        </div>
+                        <a class="about__btn btn btn-icon" href="#">Детальніше про нас</a>
+                    </div>
+                    <a class="about__btn btn-mobile btn btn-icon" href="#">Детальніше про нас</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages">
+            <div class="advantages__bg">
+                <img src="img/advantages.png" alt="">
+            </div>
+            <div class="container">
+                <div class="advantages__inner">
+                    <h2 class="advantages__title">наші переваги</h2>
+                    <p class="advantages__name">ЧОМУ ОБИРАЮТЬ RAROG AEROSPACE</p>
+                    <div class="advantages__slider">
+                        <div class="swiper-wrapper">
+                            <div class="advantages__slide swiper-slide">
+                                <div class="advantages__slide-image">
+                                    <img src="img/advantages/1.svg" alt="">
+                                </div>
+                                <h3 class="advantages__slide-title">Надійність</h3>
+                                <p class="advantages__slide-descr">Наші дрони пройшли випробування в бойових умовах.</p>
+                            </div>
+                            <div class="advantages__slide swiper-slide">
+                                <div class="advantages__slide-image">
+                                    <img src="img/advantages/2.svg" alt="">
+                                </div>
+                                <h3 class="advantages__slide-title">Доступність</h3>
+                                <p class="advantages__slide-descr">Ми забезпечуємо простоту в експлуатації та обслуговуванні нашої продукції.</p>
+                            </div>
+                            <div class="advantages__slide swiper-slide">
+                                <div class="advantages__slide-image">
+                                    <img src="img/advantages/3.svg" alt="">
+                                </div>
+                                <h3 class="advantages__slide-title">Перевага 3</h3>
+                                <p class="advantages__slide-descr">Короткий опис переваги 3.Короткий опис переваги 3. Короткий опис переваги 3.</p>
+                            </div>
+                            <div class="advantages__slide swiper-slide">
+                                <div class="advantages__slide-image">
+                                    <img src="img/advantages/4.svg" alt="">
+                                </div>
+                                <h3 class="advantages__slide-title">Перевага 4</h3>
+                                <p class="advantages__slide-descr">Короткий опис переваги 3.Короткий опис переваги 3. Короткий опис переваги 3.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="advantages__slider-info slider-info slider-info-white">
+                        <div class="advantages__slider-pagination slider-pagination"></div>
+                        <div class="advantages__slider-buttons slider-buttons">
+                            <div class="advantages__slider-prev slider-prev"></div>
+                            <div class="advantages__slider-next slider-next"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <div class="container">
+                <div class="gallery__inner">
+                    <h2 class="gallery__title title">Галерея</h2>
+                    <p class="gallery__descr show-mobile">Розробки тестують професійні військові в полігонних умовах та на полі бою.</p>
+                    <div class="gallery__bottom">
+                        <div class="gallery__image">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <img src="img/gallery/1.png" alt="">
+                        </div>
+                        <div class="gallery__content">
+                            <div class="gallery__slider">
+                                <div class="swiper-wrapper">
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/2.png" alt="">
+                                    </div>
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/3.png" alt="">
+                                    </div>
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/4.png" alt="">
+                                    </div>
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/2.png" alt="">
+                                    </div>
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/3.png" alt="">
+                                    </div>
+                                    <div class="gallery__slide swiper-slide">
+                                        <img src="img/gallery/4.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="gallery__descr hide-mobile">Розробки тестують професійні військові в полігонних умовах та на полі бою.</p>
+                            <div class="gallery__slider-info slider-info">
+                                <div class="gallery__slider-pagination slider-pagination"></div>
+                                <div class="gallery__slider-buttons slider-buttons">
+                                    <button class="gallery__slider-prev slider-prev"></button>
+                                    <button class="gallery__slider-next slider-next"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner">
+            <div class="container">
+                <div class="banner__inner">
+                    <div class="banner__bg">
+                        <img class="hide-mobile" src="img/bannerbg.png" alt="">
+                        <img class="show-mobile" src="img/bannerbg-mobile.png" alt="">
+                    </div>
+                    <h2 class="banner__title">
+                        <span>Integrated</span>
+                        <span>UAV systems.</span>
+                        <span class="color-black">Mission-ready</span>
+                    </h2>
+                    <p class="banner__descr">БпЛА РАРОГ широко використовуються на полі бою в Україні з 2023 року, кодифіковані та прийняті на озброєння Збройними силами України.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="feedback">
+            <div class="container">
+                <div class="feedback__inner">
+                    <div class="feedback__content">
+                        <div class="feedback__bg">
+                            <img src="img/feedback.png" alt="">
+                        </div>
+                        <h2 class="feedback__title">зв’яжіться з нами,</h2>
+                        <p class="feedback__descr">Якщо маєте питання щодо нашої продукції або співпраці. Ми завжди раді допомогти.</p>
+                        <div class="feedback__info">
+                            <h3 class="feedback__info-title">КОНТАКТНА ІНФОРМАЦІЯ:</h3>
+                            <div class="feedback__info-block">
+                                <div class="feedback__info-item">
+                                    <h4 class="feedback__info-name">клієнтський відділ</h4>
+                                    <a class="feedback__info-link" href="tel:+380990000000">+380990000000</a>
+                                </div>
+                                <div class="feedback__info-item">
+                                    <h4 class="feedback__info-name">email</h4>
+                                    <a class="feedback__info-link" href="mailto:support@rarogaerospace.com">support@rarogaerospace.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="feedback__form" action="#">
+                        <input class="feedback__form-input" type="text" name="Ваше ім’я" placeholder="Ваше ім’я" required>
+                        <input class="feedback__form-input" type="tel" name="Номер телефону" placeholder="Номер телефону" required>
+                        <input class="feedback__form-input" type="email" name="Email" placeholder="Email" required>
+                        <textarea class="feedback__form-textarea" name="message" id="message" placeholder="Ваше повідомлення"></textarea>
+                        <button class="feedback__form-btn btn btn-icon" type="submit">Надіслати</button>
+                        <p class="feedback__form-agreed">*Відправляючи форму, ви підтверджуєте, що ознайомлені і погоджуєтесь з нашою <a href="#">Політикою конфіденційності.</a></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__top">
+                    <span class="footer__bottom-line"></span>
+                    <span class="footer__bottom-line"></span>
+                    <div class="footer__start">
+                        <a class="footer__logo" href="index.html">
+                            <img src="img/logo.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="footer__block">
+                        <h3 class="footer__name">КОМПАНІЯ</h3>
+                        <ul class="footer__menu">
+                            <li>
+                                <a href="#">ПРО НАС</a>
+                            </li>
+                            <li>
+                                <a href="#">КОНТАКТИ</a>
+                            </li>
+                            <li>
+                                <a href="#">ПОЛІТИКА КОНФІДЕНЦІЙОНСТІ</a>
+                            </li>
+                            <li>
+                                <a href="#">УМОВИ ВИКОРИСТАННЯ</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__block">
+                        <h3 class="footer__name">КАТАЛОГ</h3>
+                        <ul class="footer__menu">
+                            <li>
+                                <a href="#">FPV-ДРОНИ</a>
+                            </li>
+                            <li>
+                                <a href="#">FPV-ДРОНИ НА ОПТОВОЛОКНІ</a>
+                            </li>
+                            <li>
+                                <a href="#">ЛІТАК-КАМІКАДЗЕ</a>
+                            </li>
+                            <li>
+                                <a href="#">РЕТРАНСЛЯТОРИ</a>
+                            </li>
+                            <li>
+                                <a href="#">ОБЛАДНАННЯ</a>
+                            </li>
+                            <li>
+                                <a href="#">КОМПЛЕКСИ</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__info">
+                        <div class="footer__info-block">
+                            <h4 class="footer__info-name">КЛІЄНТСЬКИЙ ВІДДІЛ</h4>
+                            <a class="footer__info-link" href="tel:+380990000000">+380990000000</a>
+                        </div>
+                        <div class="footer__info-block">
+                            <h4 class="footer__info-name">EMAIL</h4>
+                            <a class="footer__info-link" href="mailto:support@rarogaerospace.com">support@rarogaerospace.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__bottom">
+                    <p class="footer__copy">© 2025 Rarog Aerospace. All rights reserved</p>
+                    <span class="footer__bottom-line"></span>
+                    <a class="footer__btn btn" href="#">ЗВ’ЯЗАТИСЬ З НАМИ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
